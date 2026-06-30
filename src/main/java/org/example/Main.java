@@ -25,7 +25,7 @@ public class Main {
         List<EquipeDTO> equipes = client.listar();
         equipes.forEach(System.out::println);
 
-        int id = equipes.getFirst().getId();
+        int id = equipes.get(5).getId();
         EquipeDTO encontrada = client.buscarPorId(id);
         System.out.println("Equipe encontrada: " + encontrada);
 
